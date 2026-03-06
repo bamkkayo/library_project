@@ -1,0 +1,104 @@
+{
+  // ===============================
+  // 🧠 기본 에디터 설정
+  // ===============================
+  "editor.fontSize": 15,
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.renderWhitespace": "boundary",
+  "editor.formatOnSave": true,
+  "editor.formatOnType": true,
+
+  // 저장 시 import 정리
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+
+  // 자동완성 강화-
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+  "editor.suggestSelection": "first",
+  "editor.acceptSuggestionOnCommitCharacter": true,
+  "editor.acceptSuggestionOnEnter": "on",
+
+  // ===============================
+  // ☕ Java 설정
+  // ===============================
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.saveActions.organizeImports": true,
+  "java.errors.incompleteClasspath.severity": "warning",
+
+  // 자동 import 순서
+  "java.completion.importOrder": [
+    "java",
+    "javax",
+    "jakarta",
+    "org",
+    "com"
+  ],
+
+  // CodeLens (참조 보기)
+  "java.referencesCodeLens.enabled": true,
+  "java.implementationsCodeLens.enabled": true,
+
+  // ===============================
+  // 📦 Maven 설정
+  // ===============================
+  "maven.executable.path": "C:\\JAVAPROJECTS\\apache-maven-3.9.12\\bin\\mvn.cmd",
+  "maven.terminal.useJavaHome": true,
+  "maven.pomfile.autoUpdateEffectivePOM": true,
+
+  // ===============================
+  // 🌐 HTML 설정
+  // ===============================
+  "html.format.wrapLineLength": 120,
+  "html.format.indentInnerHtml": true,
+  "html.autoClosingTags": true,
+  "html.suggest.html5": true,
+
+  // ===============================
+  // 🎨 CSS 설정
+  // ===============================
+  "css.validate": true,
+  "css.lint.unknownAtRules": "ignore",
+  "css.format.spaceAroundSelectorSeparator": true,
+  "css.format.newlineBetweenSelectors": true,
+
+  // ===============================
+  // 📄 JSP 설정 (중요🔥)
+  // ===============================
+  "files.associations": {
+    "*.jsp": "html"
+  },
+
+  "emmet.includeLanguages": {
+    "jsp": "html"
+  },
+
+  "emmet.triggerExpansionOnTab": true,
+
+  // ===============================
+  // 💾 자동 저장
+  // ===============================
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "files.trimTrailingWhitespace": true,
+
+  // ===============================
+  // 🔎 Git
+  // ===============================
+  "git.autofetch": true,
+
+  // ===============================
+  // ⚡ 성능 안정화
+  // ===============================
+  "java.server.launchMode": "Standard",
+  "workbench.startupEditor": "none",
+  "java.dependency.packagePresentation": "hierarchical"
+}
